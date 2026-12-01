@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-24T14:40:52.045268Z",
+  "generated_utc": "2026-12-01T22:13:19.751508Z",
   "source": "NOAA CoralTemp v3.1 (NCEI, 0.05\u00b0 \u00b7 5km)",
   "climatology": "1985\u20131990 & 1993 baseline",
   "weekly": {
@@ -17,18 +17,18 @@
     "derived_dmi": 0.727
   },
   "monthly": {
-    "date_start": "2026-10-18",
+    "date_start": "2026-10-25",
     "date_end": "2026-11-13",
-    "n_days": 27,
+    "n_days": 20,
     "west_pole": {
       "region": "50\u201370\u00b0E, 10\u00b0S\u201310\u00b0N",
-      "anomaly_c": 1.391
+      "anomaly_c": 1.428
     },
     "east_pole": {
       "region": "90\u2013110\u00b0E, 10\u00b0S\u20130\u00b0N",
-      "anomaly_c": 0.677
+      "anomaly_c": 0.672
     },
-    "derived_dmi": 0.714
+    "derived_dmi": 0.756
   },
   "errors": []
 }
