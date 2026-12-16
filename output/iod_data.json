@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T17:05:08.889074Z",
+  "generated_utc": "2026-12-16T00:00:12.326354Z",
   "bom": {
     "source": "BOM",
     "description": "Bureau of Meteorology \u2014 HadISST based, weekly",
@@ -7,16 +7,16 @@
     "cadence": "Weekly (updates Monday)",
     "baseline": "1981\u20132010",
     "latest": {
-      "week_ending": "2026-12-06",
-      "dmi": 0.44,
+      "week_ending": "2026-12-13",
+      "dmi": 0.41,
       "phase": "Positive",
-      "lag_days": 2
+      "lag_days": 3
     },
     "trend_4wk": [
-      0.8,
       0.53,
       0.32,
-      0.44
+      0.44,
+      0.41
     ],
     "weekly": [
       {
@@ -1258,6 +1258,10 @@
       {
         "date": "2026-12-06",
         "dmi": 0.44
+      },
+      {
+        "date": "2026-12-13",
+        "dmi": 0.41
       }
     ]
   },
@@ -1268,11 +1272,6 @@
     "cadence": "Monthly (updated ~15th each month)",
     "note": "Forecast only \u2014 not observed value",
     "forecast": [
-      {
-        "date": "2026-12-15",
-        "dmi": 0.176,
-        "phase": "Neutral"
-      },
       {
         "date": "2027-01-15",
         "dmi": -0.027,
@@ -1296,6 +1295,11 @@
       {
         "date": "2027-05-15",
         "dmi": -0.071,
+        "phase": "Neutral"
+      },
+      {
+        "date": "2027-06-15",
+        "dmi": 0.034,
         "phase": "Neutral"
       }
     ]
